@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ASPLab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26502F21-26CA-0EF8-7A2E-9E12BCA0A086}|WebAppMinimalAPI01\\WebAppMinimalAPI01.csproj|c:\\asplab\\webappminimalapi01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26502F21-26CA-0EF8-7A2E-9E12BCA0A086}|WebAppMinimalAPI01\\WebAppMinimalAPI01.csproj|solutionrelative:webappminimalapi01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ASPLab\\WebAppMinimalAPI01\\Program.cs",
+              "RelativeDocumentMoniker": "WebAppMinimalAPI01\\Program.cs",
+              "ToolTip": "C:\\ASPLab\\WebAppMinimalAPI01\\Program.cs",
+              "RelativeToolTip": "WebAppMinimalAPI01\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T12:42:02.384Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
