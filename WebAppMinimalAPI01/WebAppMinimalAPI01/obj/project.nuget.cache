@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "NTZi9MkW6ko=",
+  "dgSpecHash": "mNbR6O+txqg=",
   "success": true,
-  "projectFilePath": "C:\\ASPLab\\WebAppMinimalAPI01\\WebAppMinimalAPI01.csproj",
+  "projectFilePath": "C:\\Users\\sanya\\Desktop\\InternetClub\\WebAppMinimalAPI01\\WebAppMinimalAPI01\\WebAppMinimalAPI01.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sanya\\.nuget\\packages\\microsoft.extensions.apidescription.server\\10.0.0\\microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
     "C:\\Users\\sanya\\.nuget\\packages\\microsoft.openapi\\2.4.1\\microsoft.openapi.2.4.1.nupkg.sha512",

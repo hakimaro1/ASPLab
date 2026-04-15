@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\ASPLab\\WebAppMinimalAPI01\\WebAppMinimalAPI01.csproj": {}
+    "C:\\Users\\sanya\\Desktop\\InternetClub\\WebAppMinimalAPI01\\WebAppMinimalAPI01\\WebAppMinimalAPI01.csproj": {}
   },
   "projects": {
-    "C:\\ASPLab\\WebAppMinimalAPI01\\WebAppMinimalAPI01.csproj": {
+    "C:\\Users\\sanya\\Desktop\\InternetClub\\WebAppMinimalAPI01\\WebAppMinimalAPI01\\WebAppMinimalAPI01.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\ASPLab\\WebAppMinimalAPI01\\WebAppMinimalAPI01.csproj",
+        "projectUniqueName": "C:\\Users\\sanya\\Desktop\\InternetClub\\WebAppMinimalAPI01\\WebAppMinimalAPI01\\WebAppMinimalAPI01.csproj",
         "projectName": "WebAppMinimalAPI01",
-        "projectPath": "C:\\ASPLab\\WebAppMinimalAPI01\\WebAppMinimalAPI01.csproj",
+        "projectPath": "C:\\Users\\sanya\\Desktop\\InternetClub\\WebAppMinimalAPI01\\WebAppMinimalAPI01\\WebAppMinimalAPI01.csproj",
         "packagesPath": "C:\\Users\\sanya\\.nuget\\packages\\",
-        "outputPath": "C:\\ASPLab\\WebAppMinimalAPI01\\obj\\",
+        "outputPath": "C:\\Users\\sanya\\Desktop\\InternetClub\\WebAppMinimalAPI01\\WebAppMinimalAPI01\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
